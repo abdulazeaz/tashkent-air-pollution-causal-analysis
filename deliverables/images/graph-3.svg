@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="739pt" height="332pt" viewBox="0.00 0.00 738.76 332.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 328)">
+<title>%0</title>
+<polygon fill="#ffffff" stroke="transparent" points="-4,4 -4,-328 734.7578,-328 734.7578,4 -4,4"/>
+<!-- season -->
+<g id="node1" class="node">
+<title>season</title>
+<ellipse fill="none" stroke="#000000" cx="321.2562" cy="-306" rx="36.5575" ry="18"/>
+<text text-anchor="middle" x="321.2562" y="-301.8" font-family="Times,serif" font-size="14.00" fill="#000000">season</text>
+</g>
+<!-- temperature -->
+<g id="node2" class="node">
+<title>temperature</title>
+<ellipse fill="none" stroke="#000000" cx="198.2562" cy="-234" rx="57.2992" ry="18"/>
+<text text-anchor="middle" x="198.2562" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">temperature</text>
+</g>
+<!-- season&#45;&gt;temperature -->
+<g id="edge1" class="edge">
+<title>season-&gt;temperature</title>
+<path fill="none" stroke="#000000" d="M297.5406,-292.1177C279.6623,-281.6523 254.8286,-267.1155 234.4708,-255.1988"/>
+<polygon fill="#000000" stroke="#000000" points="236.1624,-252.1335 225.7641,-250.1022 232.6261,-258.1746 236.1624,-252.1335"/>
+</g>
+<!-- heating_activity -->
+<g id="node3" class="node">
+<title>heating_activity</title>
+<ellipse fill="none" stroke="#000000" cx="73.2562" cy="-162" rx="73.0132" ry="18"/>
+<text text-anchor="middle" x="73.2562" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">heating_activity</text>
+</g>
+<!-- season&#45;&gt;heating_activity -->
+<g id="edge2" class="edge">
+<title>season-&gt;heating_activity</title>
+<path fill="none" stroke="#000000" d="M284.8866,-303.1629C244.2032,-298.3899 178.0193,-285.6769 132.2562,-252 110.5309,-236.0125 94.5449,-209.4327 84.7345,-189.2929"/>
+<polygon fill="#000000" stroke="#000000" points="87.8039,-187.5926 80.4165,-179.998 81.4555,-190.5418 87.8039,-187.5926"/>
+</g>
+<!-- greenhouse_activity -->
+<g id="node4" class="node">
+<title>greenhouse_activity</title>
+<ellipse fill="none" stroke="#000000" cx="253.2562" cy="-162" rx="88.6063" ry="18"/>
+<text text-anchor="middle" x="253.2562" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">greenhouse_activity</text>
+</g>
+<!-- season&#45;&gt;greenhouse_activity -->
+<g id="edge3" class="edge">
+<title>season-&gt;greenhouse_activity</title>
+<path fill="none" stroke="#000000" d="M312.9181,-288.3428C301.2563,-263.6472 279.9648,-218.5594 266.2231,-189.4592"/>
+<polygon fill="#000000" stroke="#000000" points="269.3121,-187.8039 261.8771,-180.256 262.9823,-190.793 269.3121,-187.8039"/>
+</g>
+<!-- precipitation -->
+<g id="node5" class="node">
+<title>precipitation</title>
+<ellipse fill="none" stroke="#000000" cx="420.2562" cy="-162" rx="59.6878" ry="18"/>
+<text text-anchor="middle" x="420.2562" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">precipitation</text>
+</g>
+<!-- season&#45;&gt;precipitation -->
+<g id="edge4" class="edge">
+<title>season-&gt;precipitation</title>
+<path fill="none" stroke="#000000" d="M321.187,-287.9012C321.9458,-268.5508 325.6297,-237.7249 340.2562,-216 349.6219,-202.089 363.891,-190.8019 377.7985,-182.213"/>
+<polygon fill="#000000" stroke="#000000" points="379.9469,-185.0124 386.8302,-176.9581 376.4266,-178.9619 379.9469,-185.0124"/>
+</g>
+<!-- humidity -->
+<g id="node6" class="node">
+<title>humidity</title>
+<ellipse fill="none" stroke="#000000" cx="395.2562" cy="-234" rx="45.8272" ry="18"/>
+<text text-anchor="middle" x="395.2562" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">humidity</text>
+</g>
+<!-- season&#45;&gt;humidity -->
+<g id="edge5" class="edge">
+<title>season-&gt;humidity</title>
+<path fill="none" stroke="#000000" d="M338.0479,-289.6621C347.6559,-280.3138 359.8863,-268.4139 370.5705,-258.0185"/>
+<polygon fill="#000000" stroke="#000000" points="373.2908,-260.255 378.0174,-250.7729 368.4093,-255.2379 373.2908,-260.255"/>
+</g>
+<!-- wind_speed -->
+<g id="node7" class="node">
+<title>wind_speed</title>
+<ellipse fill="none" stroke="#000000" cx="516.2562" cy="-234" rx="57.3263" ry="18"/>
+<text text-anchor="middle" x="516.2562" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">wind_speed</text>
+</g>
+<!-- season&#45;&gt;wind_speed -->
+<g id="edge6" class="edge">
+<title>season-&gt;wind_speed</title>
+<path fill="none" stroke="#000000" d="M350.8725,-295.0647C382.3655,-283.4366 432.617,-264.8821 469.4715,-251.2743"/>
+<polygon fill="#000000" stroke="#000000" points="470.8391,-254.5004 479.0077,-247.7533 468.4144,-247.9337 470.8391,-254.5004"/>
+</g>
+<!-- wind_direction -->
+<g id="node8" class="node">
+<title>wind_direction</title>
+<ellipse fill="none" stroke="#000000" cx="661.2562" cy="-234" rx="69.5032" ry="18"/>
+<text text-anchor="middle" x="661.2562" y="-229.8" font-family="Times,serif" font-size="14.00" fill="#000000">wind_direction</text>
+</g>
+<!-- season&#45;&gt;wind_direction -->
+<g id="edge7" class="edge">
+<title>season-&gt;wind_direction</title>
+<path fill="none" stroke="#000000" d="M355.504,-299.1415C405.4297,-289.0918 501.0927,-269.6409 582.2562,-252 587.6686,-250.8236 593.285,-249.5833 598.9146,-248.3265"/>
+<polygon fill="#000000" stroke="#000000" points="600.0308,-251.6631 609.0208,-246.0568 598.4968,-244.8332 600.0308,-251.6631"/>
+</g>
+<!-- temperature&#45;&gt;heating_activity -->
+<g id="edge8" class="edge">
+<title>temperature-&gt;heating_activity</title>
+<path fill="none" stroke="#000000" d="M170.8244,-218.1993C153.3288,-208.1218 130.4125,-194.922 111.1858,-183.8475"/>
+<polygon fill="#000000" stroke="#000000" points="112.777,-180.7249 102.3648,-178.7665 109.2831,-186.7907 112.777,-180.7249"/>
+</g>
+<!-- temperature&#45;&gt;greenhouse_activity -->
+<g id="edge9" class="edge">
+<title>temperature-&gt;greenhouse_activity</title>
+<path fill="none" stroke="#000000" d="M211.8517,-216.2022C218.3302,-207.7214 226.2057,-197.4115 233.3419,-188.0696"/>
+<polygon fill="#000000" stroke="#000000" points="236.3374,-189.9139 239.6265,-179.8425 230.7747,-185.6646 236.3374,-189.9139"/>
+</g>
+<!-- pm25_level -->
+<g id="node9" class="node">
+<title>pm25_level</title>
+<ellipse fill="none" stroke="#000000" cx="508.2562" cy="-90" rx="56.7639" ry="18"/>
+<text text-anchor="middle" x="508.2562" y="-85.8" font-family="Times,serif" font-size="14.00" fill="#000000">pm25_level</text>
+</g>
+<!-- heating_activity&#45;&gt;pm25_level -->
+<g id="edge14" class="edge">
+<title>heating_activity-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M126.9682,-149.6916C136.3752,-147.6842 146.0855,-145.7062 155.2562,-144 256.4861,-125.1667 374.9417,-108.042 445.666,-98.3357"/>
+<polygon fill="#000000" stroke="#000000" points="446.3127,-101.7799 455.7467,-96.9581 445.3648,-94.8444 446.3127,-101.7799"/>
+</g>
+<!-- greenhouse_activity&#45;&gt;pm25_level -->
+<g id="edge15" class="edge">
+<title>greenhouse_activity-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M305.1666,-147.3429C349.1659,-134.9196 411.9618,-117.189 456.0462,-104.7417"/>
+<polygon fill="#000000" stroke="#000000" points="457.0385,-108.0984 465.7112,-102.0127 455.1364,-101.3618 457.0385,-108.0984"/>
+</g>
+<!-- precipitation&#45;&gt;pm25_level -->
+<g id="edge13" class="edge">
+<title>precipitation-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M441.111,-144.937C452.6182,-135.522 467.0781,-123.6912 479.6292,-113.4221"/>
+<polygon fill="#000000" stroke="#000000" points="482.0279,-115.9818 487.5511,-106.9405 477.5952,-110.5641 482.0279,-115.9818"/>
+</g>
+<!-- humidity&#45;&gt;pm25_level -->
+<g id="edge10" class="edge">
+<title>humidity-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M430.2332,-222.2117C450.4819,-213.6135 474.7566,-199.9406 489.2562,-180 502.1917,-162.2104 506.7079,-137.511 508.1199,-118.4865"/>
+<polygon fill="#000000" stroke="#000000" points="511.625,-118.4707 508.626,-108.3092 504.6336,-118.123 511.625,-118.4707"/>
+</g>
+<!-- wind_speed&#45;&gt;pm25_level -->
+<g id="edge11" class="edge">
+<title>wind_speed-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M519.4918,-216.0088C522.2895,-197.7969 525.4257,-168.8542 522.2562,-144 521.1708,-135.4887 519.16,-126.4011 516.9942,-118.1555"/>
+<polygon fill="#000000" stroke="#000000" points="520.2925,-116.9542 514.2261,-108.2681 513.5517,-118.8414 520.2925,-116.9542"/>
+</g>
+<!-- wind_direction&#45;&gt;pm25_level -->
+<g id="edge12" class="edge">
+<title>wind_direction-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M642.4106,-216.5312C631.0464,-205.978 616.2935,-192.2442 603.2562,-180 579.6766,-157.8548 552.9389,-132.5026 533.8502,-114.3612"/>
+<polygon fill="#000000" stroke="#000000" points="536.0829,-111.6545 526.424,-107.3006 531.2596,-116.7276 536.0829,-111.6545"/>
+</g>
+<!-- aqi_category -->
+<g id="node10" class="node">
+<title>aqi_category</title>
+<ellipse fill="none" stroke="#000000" cx="508.2562" cy="-18" rx="60.8159" ry="18"/>
+<text text-anchor="middle" x="508.2562" y="-13.8" font-family="Times,serif" font-size="14.00" fill="#000000">aqi_category</text>
+</g>
+<!-- pm25_level&#45;&gt;aqi_category -->
+<g id="edge16" class="edge">
+<title>pm25_level-&gt;aqi_category</title>
+<path fill="none" stroke="#000000" d="M508.2562,-71.8314C508.2562,-64.131 508.2562,-54.9743 508.2562,-46.4166"/>
+<polygon fill="#000000" stroke="#000000" points="511.7563,-46.4132 508.2562,-36.4133 504.7563,-46.4133 511.7563,-46.4132"/>
+</g>
+<!-- day_type -->
+<g id="node11" class="node">
+<title>day_type</title>
+<ellipse fill="none" stroke="#000000" cx="658.2562" cy="-162" rx="46.372" ry="18"/>
+<text text-anchor="middle" x="658.2562" y="-157.8" font-family="Times,serif" font-size="14.00" fill="#000000">day_type</text>
+</g>
+<!-- day_type&#45;&gt;pm25_level -->
+<g id="edge17" class="edge">
+<title>day_type-&gt;pm25_level</title>
+<path fill="none" stroke="#000000" d="M628.9786,-147.9468C606.1471,-136.9876 574.1742,-121.6406 548.868,-109.4937"/>
+<polygon fill="#000000" stroke="#000000" points="550.0583,-106.1827 539.5285,-105.0107 547.0292,-112.4934 550.0583,-106.1827"/>
+</g>
+</g>
+</svg>

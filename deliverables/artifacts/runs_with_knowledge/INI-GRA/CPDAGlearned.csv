@@ -1,0 +1,19 @@
+ID,Variable 1,Dependency,Variable 2
+1,season,-,temperature
+2,season,-,wind_speed
+3,season,-,wind_direction
+4,season,-,humidity
+5,season,-,heating_activity
+6,day_type,->,pm25_level
+7,wind_speed,->,pm25_level
+8,wind_direction,->,pm25_level
+9,precipitation,-,season
+10,precipitation,-,humidity
+11,precipitation,->,pm25_level
+12,humidity,-,heating_activity
+13,humidity,->,pm25_level
+14,heating_activity,-,temperature
+15,heating_activity,-,greenhouse_activity
+16,heating_activity,->,pm25_level
+17,greenhouse_activity,->,pm25_level
+18,pm25_level,->,aqi_category

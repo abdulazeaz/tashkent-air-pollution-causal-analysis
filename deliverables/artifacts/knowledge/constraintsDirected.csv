@@ -1,0 +1,17 @@
+ID,Parent,Child
+1,season,temperature
+2,season,humidity
+3,season,heating_activity
+4,season,wind_speed
+5,season,greenhouse_activity
+6,season,precipitation
+7,pm25_level,aqi_category
+8,day_type,pm25_level
+9,temperature,heating_activity
+10,temperature,greenhouse_activity
+11,heating_activity,pm25_level
+12,greenhouse_activity,pm25_level
+13,humidity,pm25_level
+14,wind_direction,pm25_level
+15,precipitation,pm25_level
+16,wind_speed,temperature
