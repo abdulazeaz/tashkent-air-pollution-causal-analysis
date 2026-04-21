@@ -7,7 +7,7 @@ This project investigates the **causal relationships behind air pollution in Tas
 ## Project Navigation
 
 ### Specification & Manuals
-- [specs/Coursework_2_Spec.md](specs/Coursework_2_Spec.md) — coursework brief
+- [raw/Coursework_2_Spec.pdf](raw/Coursework_2_Spec.pdf) — coursework brief
 - [specs/bayesys_manual.md](specs/bayesys_manual.md) — Bayesys v3.671 user manual
 - [raw/](raw/) — original PDFs, expert review, and Ecology Committee sources
 
